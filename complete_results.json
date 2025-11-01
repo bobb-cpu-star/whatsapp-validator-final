@@ -1,0 +1,14 @@
+{
+  "summary": {
+    "total": 5970,
+    "valid": 65,
+    "invalid": 5905,
+    "errors": 0
+  },
+  "performance": {
+    "achievedSpeed": 444.03123837857936,
+    "totalTime": 13.445,
+    "successRate": "1.1%"
+  },
+  "timestamp": "2025-11-01T11:35:54.512Z"
+}

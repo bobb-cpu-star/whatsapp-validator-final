@@ -1,0 +1,21 @@
+{
+  "name": "whatsapp-validator-final",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "WhatsApp Number Validator - 400/second Stable Version",
+  "main": "src/cli.js",
+  "scripts": {
+    "start": "node src/cli.js",
+    "validate": "node src/cli.js",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": ["whatsapp", "validator", "number-check", "bulk-validation"],
+  "author": "Professional Developer",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.5.0"
+  },
+  "bin": {
+    "whatsapp-validator": "./src/cli.js"
+  }
+}
